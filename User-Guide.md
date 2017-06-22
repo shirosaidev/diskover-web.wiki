@@ -1,6 +1,6 @@
 ## Getting Started
 
-Edit diskover web settings in `src/diskover/Constants.php`.
+Edit diskover-web settings in `src/diskover/Constants.php`.
 
 ```
 <?php
@@ -10,7 +10,7 @@ namespace diskover;
 class Constants {
     // set to your Elasticearch host or ip
     const ES_HOST = 'localhost';
-    // don't change following two lines
+    // Elasticsearch index you want to use or diskover-* for all
     const ES_INDEX = 'diskover-*';
     const ES_TYPE = 'file';
     // set following two lines if using X-Pack http-auth
@@ -33,12 +33,17 @@ $ cd public
 $ php -S <IP>:8000
 ```
 
-By default diskover web will communicate with the Elasticsearch API at `http://<ES_HOST>:9200`. If you are running ES 
-on a different port than default 9200, you will need to pass this information to diskover web when starting
+By default diskover web will communicate with the Elasticsearch API at `http://<ES_HOST>:9200`. If you are running ES on a different port than default 9200, you will need to pass this information to diskover web when starting
 it up via an environment variable:
 
 ```sh
 $ APP_ES_PORT=<PORT> php -S <IP>:8000
+```
+
+You can also change the index this way:
+
+```sh
+$ APP_ES_INDEX=<INDEX> php -S <IP>:8000
 ```
 
 Open your web browser and visit `http://<IP>:8000`.
