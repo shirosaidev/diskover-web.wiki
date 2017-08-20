@@ -1,4 +1,4 @@
-## Getting Started
+## Adjust Settings
 
 Edit diskover-web settings in `src/diskover/Constants.php`.
 
