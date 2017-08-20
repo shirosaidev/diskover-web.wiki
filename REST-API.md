@@ -49,14 +49,17 @@ Updating file tags is done with the PUT method. You can send a JSON object in th
 Tag files delete.
 
 `PUT http://localhost:8000/api.php/tagfiles`
+
 `{"tag": "delete", "files": [“/Users/shirosai/file1.png", “/Users/shirosai/file2.png"]}`
 
 Tag all files in directory archive.
 
 `PUT http://localhost:8000/api.php/tagdir`
+
 `{"tag": "archive", "path_parent": "/Users/cp/Downloads"}`
 
 Tag all files in directory with custom tag “version 1”.
 
 `PUT http://localhost:8000/api.php/tagdir`
+
 `{"tag_custom”: “version 1“, "path_parent": "/Users/cp/Downloads"}`
