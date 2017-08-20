@@ -1,6 +1,6 @@
-# Usage
+## Usage
 
-## List
+### List
 
 List files with custom tag “version 1”.
 `GET http://localhost:8000/api.php/tagfiles?custom=version%201`
@@ -33,7 +33,7 @@ List total file size of duplicate files.
 `GET http://localhost:8000/api.php/dupessize`
 
 
-## Update
+### Update
 Updating file tags is done with the PUT method. The call returns the number of files affected.
 
 Tag files delete.
