@@ -56,10 +56,10 @@ Tag all files in directory archive.
 
 `PUT http://localhost:8000/api.php/tagdir`
 
-`{"tag": "archive", "path_parent": "/Users/cp/Downloads"}`
+`{"tag": "archive", "path_parent": "/Users/shirosai/Downloads"}`
 
 Tag all files in directory with custom tag “version 1”.
 
 `PUT http://localhost:8000/api.php/tagdir`
 
-`{"tag_custom”: “version 1“, "path_parent": "/Users/cp/Downloads"}`
+`{"tag_custom”: “version 1“, "path_parent": "/Users/shirosai/Downloads"}`
