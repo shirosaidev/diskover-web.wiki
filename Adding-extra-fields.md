@@ -5,6 +5,4 @@ If you want to display extra custom diskover index fields (created from diskover
 const EXTRA_FIELDS = "";  // ['md5_checksum' => 'MD5 Checksum']
 ```
 
-Format:
-
 ['es_fieldname => 'description', 'es_fieldname' => 'description']
