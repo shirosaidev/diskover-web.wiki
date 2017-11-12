@@ -7,7 +7,7 @@ namespace diskover;
 
 class Constants {
     // diskover-web version
-    const VERSION = '1.3.3';
+    const VERSION = '1.3.4';
     // set to your Elasticsearch host or ip
     const ES_HOST = 'localhost';
     // set to your Elasticsearch port, default 9200
@@ -23,6 +23,8 @@ class Constants {
     // diskover.py socket listener
     const SOCKET_LISTENER_HOST = '127.0.0.1';
     const SOCKET_LISTENER_PORT = 9999;
+    // additional custom ES fields to display in search results
+    const EXTRA_FIELDS = "";  // ['md5_checksum' => 'MD5 Checksum']
 }
 ```
 
