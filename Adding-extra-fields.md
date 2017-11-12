@@ -4,5 +4,7 @@ If you want to display extra custom diskover index fields (created from diskover
 // additional custom ES fields to display in search results
 const EXTRA_FIELDS = "";  // ['md5_checksum' => 'MD5 Checksum']
 ```
-format:
+
+Format:
+
 ['es_fieldname => 'description', 'es_fieldname' => 'description']
