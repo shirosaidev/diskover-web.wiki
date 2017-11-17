@@ -56,4 +56,4 @@ $ APP_ES_INDEX=<INDEX> php -S <IP>:8000
 APP_ES_INDEX2 for index2.
 
 
-Open your web browser and visit `http://<IP>:8000`.
+Open your web browser and visit `http://<IP>:8000`. Cookies are required.
