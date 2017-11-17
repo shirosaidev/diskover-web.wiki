@@ -41,8 +41,7 @@ $ cd public
 $ php -S <IP>:8000
 ```
 
-By default diskover web will communicate with the Elasticsearch API at `http://<ES_HOST>:9200`. If you are running ES on a different port than default 9200, you will need to pass this information to diskover web when starting
-it up via an environment variable:
+By default diskover web will communicate with the Elasticsearch API at `http://<ES_HOST>:9200`. If you are running ES on a different port than default 9200, you will need to change config file or pass this information to diskover web when starting it up via an environment variable:
 
 ```sh
 $ APP_ES_PORT=<PORT> php -S <IP>:8000
