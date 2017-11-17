@@ -7,13 +7,12 @@ namespace diskover;
 
 class Constants {
     // diskover-web version
-    const VERSION = '1.3.4';
+    const VERSION = '1.3.5';
     // set to your Elasticsearch host or ip
     const ES_HOST = 'localhost';
     // set to your Elasticsearch port, default 9200
     const ES_PORT = 9200;
-    // Elasticsearch index you want to use or diskover-* for all
-    const ES_INDEX = 'diskover-*';
+    // Elasticsearch doc type
     const ES_TYPE = 'file';
     // set following two lines if using X-Pack http-auth
     const ES_USER = '';
@@ -49,10 +48,12 @@ it up via an environment variable:
 $ APP_ES_PORT=<PORT> php -S <IP>:8000
 ```
 
-You can also change the index this way:
+You can also change the index(s) used this way:
 
 ```sh
 $ APP_ES_INDEX=<INDEX> php -S <IP>:8000
 ```
+APP_ES_INDEX2 for index2.
+
 
 Open your web browser and visit `http://<IP>:8000`.
