@@ -7,13 +7,11 @@ namespace diskover;
 
 class Constants {
     // diskover-web version
-    const VERSION = '1.3.5';
+    const VERSION = '1.4.0';
     // set to your Elasticsearch host or ip
     const ES_HOST = 'localhost';
     // set to your Elasticsearch port, default 9200
     const ES_PORT = 9200;
-    // Elasticsearch doc type
-    const ES_TYPE = 'file';
     // set following two lines if using X-Pack http-auth
     const ES_USER = '';
     const ES_PASS = '';
@@ -24,6 +22,14 @@ class Constants {
     const SOCKET_LISTENER_PORT = 9999;
     // additional custom ES fields to display in search results
     const EXTRA_FIELDS = "";  // ['md5_checksum' => 'MD5 Checksum']
+    // default min file size (bytes) filter
+    const FILTER = 1;
+    // default mtime filter
+    const MTIME = 0;
+    // default maxdepth filter
+    const MAXDEPTH = 2;
+    // default don't use count (use size)
+    const USE_COUNT = 0;
 }
 ```
 
@@ -54,5 +60,6 @@ $ APP_ES_INDEX=<INDEX> php -S <IP>:8000
 ```
 APP_ES_INDEX2 for index2.
 
+If no indices are set as args, you will have the option to pick your indices when you open the dashboard page. To change your indices after you can do this on the Admin page.
 
 Open your web browser and visit `http://<IP>:8000`. Cookies are required.
