@@ -60,6 +60,6 @@ $ APP_ES_INDEX=<INDEX> php -S <IP>:8000
 ```
 APP_ES_INDEX2 for index2.
 
-If no indices are set as args, you will have the option to pick your indices when you open the dashboard page. To change your indices after you can do this on the Admin page.
+If no indices are set as args, you will have the option to pick your indices when you open the dashboard page. You can change your indices after on the Admin page or by removing diskover cookies.
 
 Open your web browser and visit `http://<IP>:8000`. Cookies are required.
