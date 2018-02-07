@@ -1,0 +1,1 @@
+To improve the performance of the analytics pages, after your index has been fully created (crawl finished), run diskover again using the -S flag to calculate directory sizes.
