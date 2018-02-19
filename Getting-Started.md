@@ -1,4 +1,4 @@
-Edit diskover-web settings in `src/diskover/Constants.php`.
+Edit diskover-web settings in `src/diskover/Constants.php`. The defaults should work fine unless you are using AWS Elasticsearch or are using a different port for Elasticsearch other than the default of 9200.
 
 ```
 <?php
