@@ -1,4 +1,4 @@
-diskover-web has a built-in tagging system for tagging both files and directories. Standard tags are "delete", "archive", "keep", and "untagged". Untagged is empty "" or not tagged. When files are first indexed they are untagged.
+diskover-web has a built-in tagging system for tagging both files and directories. Standard tags are "delete", "archive", "keep", and "untagged". When files are indexed they are untagged (tag and tag_custom fields are empty).
 
 Custom tags can be added/edited on the Admin page and colors can be set using hex color codes for each Custom tag.
 
