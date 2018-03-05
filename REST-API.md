@@ -1,65 +1,70 @@
 ## Usage
 
-### List
-
-List files with custom tag “version 1”.
-
-`GET http://localhost:8000/api.php/diskover-2018.01.17/tagfiles?custom=version%201`
-
-List files tagged archive.
-
-`GET http://localhost:8000/api.php/diskover-2018.01.17/tagfiles?archive`
-
-List total file size for tags.
-
-`GET http://localhost:8000/api.php/diskover-2018.01.17/tagsizes`
-
-List total file size for tag.
-
-`GET http://localhost:8000/api.php/diskover-2018.01.17/tagsize?delete`
-
-List tag size for custom tag “version 1”.
-
-`GET http://localhost:8000/api.php/diskover-2018.01.17/tagsize?custom=version%201`
-
-List total number of files for tags.
-
-`GET http://localhost:8000/api.php/diskover-2018.01.17/tagcounts`
-
-List total number of files for tag delete.
-
-`GET http://localhost:8000/api.php/diskover-2018.01.17/tagcount?delete`
-
-List total number of files for custom tag “version 1”.
-
-`GET http://localhost:8000/api.php/diskover-2018.01.17/tagcount?custom=version+1`
-
-List all duplicate files.
-
-`GET http://localhost:8000/api.php/diskover-2018.01.17/dupes`
-
-List total file size of duplicate files.
-
-`GET http://localhost:8000/api.php/diskover-2018.01.17/dupessize`
-
-
-### Update (with JSON object)
-Updating file tags is done with the PUT method. You can send a JSON object in the body. The call returns the number of files affected.
-
-Tag files delete.
-
-`PUT http://localhost:8000/api.php/diskover-2018.01.17/tagfiles`
-
-`{"tag": "delete", "files": [“/Users/shirosai/file1.png", “/Users/shirosai/file2.png"]}`
-
-Tag all files in directory archive.
-
-`PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir`
-
-`{"tag": "archive", "path_parent": "/Users/shirosai/Downloads"}`
-
-Tag all files in directory with custom tag “version 1”.
-
-`PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir`
-
-`{"tag_custom”: “version 1“, "path_parent": "/Users/shirosai/Downloads"}`
+<h4>Get (with curl or web browser)</h4>
+					<p>Getting file/directory tag info is done with the GET method.<br />
+					<p>Curl example:<br />
+					<code>curl -X GET http://localhost:8000/api.php/index/endpoint</code></p>
+                    <p>List all files with no tag (untagged):<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tags?tag=&type=file</code></p>
+                    <p>List all directories with no tag (untagged) and no custom tag:<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tags?tag=&tag_custom=&type=directory</code></p>
+					<p>List files with custom tag "version 1":<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tags?tag_custom=version%201&type=file</code></p>
+                    <p>List directories with custom tag "version 1":<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tags?tag_custom=version%201&type=directory</code></p>
+                    <p>List files/directories (all items) with custom tag "version 1":<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tags?tag_custom=version%201</code></p>
+					<p>List files tagged archive:<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tags?tag=archive&type=file</code></p>
+                    <p>List directories tagged delete:<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tags?tag=delete&type=directory</code></p>
+					<p>List total size (in bytes) of files for each tag:<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tagsize?type=file</code></p>
+					<p>List total size (in bytes) of files tagged delete:<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tagsize?tag=delete&type=file</code></p>
+					<p>List total size (in bytes) of files with custom tag "version 1":<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tagsize?tag_custom=version%201&type=file</code></p>
+					<p>List total number of files for each tag:<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tagcount&type=file</code></p>
+					<p>List total number of files tagged delete:<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tagcount?tag=delete&type=file</code></p>
+					<p>List total number of files with custom tag "version 1":<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tagcount?tag_custom=version+1&type=file</code></p>
+                    <p>List total number of files tagged keep and custom tag "version 1":<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tagcount?tag=keep&tag_custom=version+1&type=file</code></p>
+					<p>List all duplicate files:<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/dupes</code></p>
+					<p>List total file size of duplicate files:<br />
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/dupessize</code></p>
+					<br>
+					<h4>Update (with JSON object)</h4>
+					<p>Updating file/directory tags is done with the PUT method. You can send a JSON object in the body. The call returns the number of items affected.<br />
+					<p>Curl example:<br />
+					<code>curl -X PUT http://localhost:8000/api.php/index/endpoint -d {}</code></p>
+					<p>Tag files delete:<br />
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagfile</code></p>
+					<code>{"tag": "delete", "files": ["/Users/shirosai/file1.png", "/Users/shirosai/file2.png"]}</code></p>
+                    <p>Tag files delete and custom tag "version 1":<br />
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagfile</code></p>
+					<code>{"tag": "delete", "tag_custom": "version 1", "files": ["/Users/shirosai/file1.png", "/Users/shirosai/file2.png"]}</code></p>
+					<p>Tag directory archive (non-recursive):<br />
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>{"tag": "archive", "path_parent": "/Users/shirosai/Downloads"}</code></p>
+					<p>Tag directory and all files in directory with custom tag "version 1" (non-recursive):<br />
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>{"tag_custom": "version 1", "path_parent": "/Users/shirosai/Downloads", "tagfiles": "true"}</code></p>
+                    <p>Tag directory and all sub dirs (no files) with custom tag "version 1" (recursive):<br />
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>{"tag_custom": "version 1", "path_parent": "/Users/shirosai/Downloads", "recursive": "true"}</code></p>
+                    <p>Tag directory and all items (files/directories) in directory and all sub dirs with custom tag "version 1" (recursive):<br />
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>{"tag_custom": "version 1", "path_parent": "/Users/shirosai/Downloads", "recursive": "true", "files": "true"}</code></p>
+                    <p>Remove tag from directory and all files in directory (non-recursive):<br />
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>{"tag": "", "path_parent": "/Users/shirosai/Downloads", "tagfiles": "true"}</code></p>
+                    <p>Remove tag_custom from directory and all files in directory (non-recursive):<br />
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>{"tag_custom": "", "path_parent": "/Users/shirosai/Downloads", "tagfiles": "true"}</code></p>
+                    <p>Remove tag and tag_custom from directory and all items (files/directories) in directory and all sub dirs (recursive):<br />
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>{"tag": "", "tag_custom": "", "path_parent": "/Users/shirosai/Downloads", "recursive": "true"}</code></p>
