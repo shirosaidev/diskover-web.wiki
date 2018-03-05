@@ -1,0 +1,11 @@
+diskover-web has a built-in tagging system for tagging both files and directories. Default tags are "delete", "archive", "keep", and "untagged".
+
+Custom tags can be added on the Admin page and colors can be set using hex color codes for each Custom tag.
+
+custom tag name|hexcolor
+
+https://www.w3schools.com/colors/colors_picker.asp
+
+To tag a file or directory, perform a search and on the results page each file/directory will have a tag button with drop down menu where you can tag the file with both regular and custom tags. Removing tags is also done on the tag drop down menu.
+
+You could also use the diskover-web REST API to perform tagging in bulk.
