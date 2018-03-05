@@ -1,4 +1,4 @@
-diskover-web has a built-in tagging system for tagging both files and directories. Default tags are "delete", "archive", "keep", and "untagged".
+diskover-web has a built-in tagging system for tagging both files and directories. Standard tags are "delete", "archive", "keep", and "untagged". Untagged is empty "" or not tagged. When files are first indexed they are untagged.
 
 Custom tags can be added/edited on the Admin page and colors can be set using hex color codes for each Custom tag.
 
@@ -18,4 +18,4 @@ To tag a file or directory, perform a search and on the results page each file/d
 
 You could also use the diskover-web REST API to perform tagging in bulk.
 
-**Tags are stored in Elasticsearch for each file/directory doc in their tag and tag_cusstom fields.**
+**Tags are stored in Elasticsearch for each file/directory doc in their tag and tag_custom fields.**
