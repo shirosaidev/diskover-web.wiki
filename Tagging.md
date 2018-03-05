@@ -2,7 +2,15 @@ diskover-web has a built-in tagging system for tagging both files and directorie
 
 Custom tags can be added on the Admin page and colors can be set using hex color codes for each Custom tag.
 
-custom tag name|hexcolor
+**custom tag name|hexcolor**
+
+for example:
+
+**fast storage|red**
+
+or
+
+**slow storage|#cccccc**
 
 https://www.w3schools.com/colors/colors_picker.asp
 
