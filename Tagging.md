@@ -1,6 +1,6 @@
 diskover-web has a built-in tagging system for tagging both files and directories. Default tags are "delete", "archive", "keep", and "untagged".
 
-Custom tags can be added on the Admin page and colors can be set using hex color codes for each Custom tag.
+Custom tags can be added/edited on the Admin page and colors can be set using hex color codes for each Custom tag.
 
 **custom tag name|hexcolor**
 
