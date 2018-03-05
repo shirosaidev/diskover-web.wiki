@@ -1,5 +1,9 @@
 Edit diskover-web settings in `src/diskover/Constants.php`. Most important is setting the ES_HOST to the hostname or ip of your ES server unless it is running on the same host as diskover-web. The rest of the default settings should work fine unless you are using AWS Elasticsearch or are using a different port for Elasticsearch other than the default of 9200.
 
+**Change the default login username/password**
+
+Your login will expire after 60 min if no activity.
+
 ```
 <?php
 
@@ -7,7 +11,7 @@ namespace diskover;
 
 class Constants {
     // diskover-web version
-    const VERSION = '1.4.6';
+    const VERSION = '1.5.0';
     // set to your Elasticsearch host or ip
     const ES_HOST = 'localhost';
     // set to your Elasticsearch port, default 9200
@@ -15,6 +19,9 @@ class Constants {
     // set following two lines if using X-Pack http-auth
     const ES_USER = '';
     const ES_PASS = '';
+    // login auth for diskover-web
+    const DISKOVER_USER = 'diskover';
+    const DISKOVER_PASS = 'darkdata';
     // set to true if using AWS
     const AWS = false;
     // diskover.py socket listener
@@ -28,6 +35,8 @@ class Constants {
     const MAXDEPTH = 2;
     // default don't use count (use size)
     const USE_COUNT = 0;
+    // default show files on analytics pages
+    const SHOW_FILES = 1;
     // default results per search page
     const SEARCH_RESULTS = 50;
 }
@@ -62,4 +71,4 @@ APP_ES_INDEX2 for index2.
 
 If no indices are set as args, you will have the option to pick your indices when you open the dashboard page. You can change your indices after on the Admin page or by removing diskover cookies.
 
-Open your web browser and visit `http://<IP>:8000`. Cookies are required.
+Open your web browser and visit `http://<IP>:8000`. The default login is diskover / darkdata. Cookies are required.
