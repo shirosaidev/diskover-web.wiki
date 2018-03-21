@@ -1,8 +1,8 @@
-Edit diskover-web settings in `src/diskover/Constants.php`. Most important is setting the ES_HOST to the hostname or ip of your ES server unless it is running on the same host as diskover-web. The rest of the default settings should work fine unless you are using AWS Elasticsearch or are using a different port for Elasticsearch other than the default of 9200.
+Copy diskover-web settings in `src/diskover/Constants.php.sample` to `src/diskover/Constants.php`. Most important is setting the ES_HOST to the hostname or ip of your ES server unless it is running on the same host as diskover-web. The rest of the default settings should work fine unless you are using AWS Elasticsearch or are using a different port for Elasticsearch other than the default of 9200.
 
 **Change the default login username/password**
 
-Your login will expire after 60 min if no activity.
+Your login will expire after 60 min if no activity. You can also choose to disable logins.
 
 ```
 <?php
@@ -20,10 +20,11 @@ class Constants {
     const ES_USER = '';
     const ES_PASS = '';
     // login auth for diskover-web
+    const LOGIN_REQUIRED = FALSE;
     const DISKOVER_USER = 'diskover';
     const DISKOVER_PASS = 'darkdata';
     // set to true if using AWS
-    const AWS = false;
+    const AWS = FALSE;
     // diskover.py socket listener
     const SOCKET_LISTENER_HOST = '127.0.0.1';
     const SOCKET_LISTENER_PORT = 9999;
