@@ -21,7 +21,7 @@ class Constants {
     const LOGIN_REQUIRED = FALSE;
     const DISKOVER_USER = 'diskover';
     const DISKOVER_PASS = 'darkdata';
-    // set to true if using AWS
+    // set to TRUE if using AWS ES
     const AWS = FALSE;
     // diskover.py socket listener
     const ENABLE_SOCKET_CLIENT = FALSE;
