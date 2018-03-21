@@ -10,8 +10,6 @@ Your login will expire after 60 min if no activity. You can also choose to disab
 namespace diskover;
 
 class Constants {
-    // diskover-web version
-    const VERSION = '1.5.0';
     // set to your Elasticsearch host or ip
     const ES_HOST = 'localhost';
     // set to your Elasticsearch port, default 9200
@@ -26,6 +24,7 @@ class Constants {
     // set to true if using AWS
     const AWS = FALSE;
     // diskover.py socket listener
+    const ENABLE_SOCKET_CLIENT = FALSE;
     const SOCKET_LISTENER_HOST = '127.0.0.1';
     const SOCKET_LISTENER_PORT = 9999;
     // default min file size (bytes) filter
@@ -38,6 +37,8 @@ class Constants {
     const USE_COUNT = 0;
     // default show files on analytics pages
     const SHOW_FILES = 1;
+    // default hide threshhold filter
+    const HIDE_THRESH = 0.9;
     // default results per search page
     const SEARCH_RESULTS = 50;
 }
