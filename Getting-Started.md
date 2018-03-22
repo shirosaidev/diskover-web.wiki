@@ -1,4 +1,6 @@
-Copy diskover-web settings in `src/diskover/Constants.php.sample` to `src/diskover/Constants.php`. Most important is setting the ES_HOST to the hostname or ip of your ES server unless it is running on the same host as diskover-web. The rest of the default settings should work fine unless you are using AWS Elasticsearch or are using a different port for Elasticsearch other than the default of 9200.
+Copy diskover-web settings in `src/diskover/Constants.php.sample` to `src/diskover/Constants.php`.
+
+Most important is setting the ES_HOST to the hostname or ip of your ES server unless it is running on the same host as diskover-web. The rest of the default settings should work fine unless you are using AWS Elasticsearch or are using a different port for Elasticsearch other than the default of 9200.
 
 **Change the default login username/password**
 
