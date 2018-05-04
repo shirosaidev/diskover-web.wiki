@@ -1,6 +1,6 @@
 diskover-web has a built-in tagging system for tagging both files and directories. Standard tags are "delete", "archive", "keep", and "untagged". When files are indexed they are untagged (tag and tag_custom fields are empty).
 
-Custom tags can be added/edited on the Admin page and colors can be set using hex color codes for each Custom tag.
+Custom tags can be added/edited on the Admin page and colors can be set using hex color codes for each Custom tag. Custom tags are stored in customtags.txt in the web document root. The user running diskover-web will need r/w permissions for this file.
 
 **custom tag name|hexcolor**
 
