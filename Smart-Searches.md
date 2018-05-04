@@ -1,3 +1,3 @@
-Smart searches allow you to create your own custom searches (using ES query) and can be used in the search input by pressing "!" key and the name of the smart search. diskover-web includes many default ones but you can edit or create your own on the Admin page.
+Smart searches allow you to create your own custom searches (using ES query) and can be used in the search input by pressing "!" key and the name of the smart search. diskover-web includes many default ones but you can edit or create your own on the Admin page. Smart searches are stored in smartsearches.txt in the web document root. The user running diskover-web will need r/w permissions for this file.
 
 You can visually see the smart searches using the Smart Searches analytics page.
