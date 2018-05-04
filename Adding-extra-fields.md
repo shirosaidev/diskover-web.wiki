@@ -1,1 +1,1 @@
-If you want to display additional diskover index fields in the search results page and file info page, you can do this on the Admin page under "Additional fields for search results".
+If you want to display additional diskover index fields in the search results page and file info page, you can do this on the Admin page under "Additional fields for search results". Extra fields are stored in extrafields.txt in the web document root. 
