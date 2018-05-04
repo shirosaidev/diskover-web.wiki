@@ -2,7 +2,7 @@ Copy diskover-web settings file (Constants.php) and other .sample files and adju
 
 ```sh
 $ cd diskover-web
-$ cp src/diskover/Constants.php.sample src/Diskover/Constants.php
+$ cp src/diskover/Constants.php.sample src/diskover/Constants.php
 $ cp public/smartsearches.txt.sample public/smartsearches.txt
 $ cp public/customtags.txt.sample public/customtags.txt
 $ cp public/extrafields.txt.sample public/extrafields.txt
