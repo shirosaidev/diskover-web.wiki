@@ -1,4 +1,12 @@
-Copy diskover-web settings in `src/diskover/Constants.php.sample` to `src/diskover/Constants.php`.
+Copy diskover-web settings file (Constants.php) and other .sample files and adjust for your environment.
+
+```sh
+$ cd diskover-web
+$ cp src/diskover/Constants.php.sample src/Diskover/Constants.php
+$ cp public/smartsearches.txt.sample public/smartsearches.txt
+$ cp public/customtags.txt.sample public/customtags.txt
+$ cp public/extrafields.txt.sample public/extrafields.txt
+```
 
 Most important is setting the ES_HOST to the hostname or ip of your ES server unless it is running on the same host as diskover-web. The rest of the default settings should work fine unless you are using AWS Elasticsearch or are using a different port for Elasticsearch other than the default of 9200.
 
@@ -12,10 +20,16 @@ Your login will expire after 60 min if no activity. You can also choose to disab
 namespace diskover;
 
 class Constants {
-    // set to your Elasticsearch host or ip
+    // set to your Elasticsearch host or ip, if you are using AWS set to your endpoint without http:// or https://
     const ES_HOST = 'localhost';
-    // set to your Elasticsearch port, default 9200
+    //const ES_HOST = 'search-diskover-testing-5koltvn6cb3scqhwd7jploobfq.ap-northeast-1.es.amazonaws.com';
+    // set to your Elasticsearch port, default 9200, if you are using AWS set to 443 or 80
     const ES_PORT = 9200;
+    //const ES_PORT = 443;
+    // set to TRUE if using AWS ES
+    const AWS = FALSE;
+    // set to TRUE if using AWS ES and HTTPS, FALSE FOR HTTP
+    const AWS_HTTPS = TRUE;
     // set following two lines if using X-Pack http-auth
     const ES_USER = '';
     const ES_PASS = '';
@@ -23,9 +37,7 @@ class Constants {
     const LOGIN_REQUIRED = FALSE;
     const DISKOVER_USER = 'diskover';
     const DISKOVER_PASS = 'darkdata';
-    // set to TRUE if using AWS ES
-    const AWS = FALSE;
-    // diskover.py socket listener
+    // diskover.py socket listener server
     const ENABLE_SOCKET_CLIENT = FALSE;
     const SOCKET_LISTENER_HOST = '127.0.0.1';
     const SOCKET_LISTENER_PORT = 9999;
