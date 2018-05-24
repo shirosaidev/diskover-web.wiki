@@ -87,7 +87,8 @@ APP_ES_INDEX2 for index2.
 
 If no indices are set as args, you will have the option to pick your indices when you open the dashboard page. You can change your indices after on the Admin page, in the url variables (index and index2) or by removing diskover cookies.
 
-Open your web browser and visit `http://<IP>:8000`. The default login is diskover / darkdata. Cookies are required.
+Open your web browser and visit `http://<IP>:8000`. The default login is diskover / darkdata.
 
 * Supported browsers are Chrome and Safari
+* Cookies are required
 * If any analytics pages are not loading (black screen, etc), please whitelist the site in any Adblock and security browser plugins you are running.
