@@ -1,4 +1,4 @@
-Copy diskover-web settings file (Constants.php) and other .sample files and adjust for your environment.
+Copy diskover-web settings file (Constants.php) and other .sample files and adjust for your environment. **Set these files to have r/w permissions for the user running your web server.**
 
 ```sh
 $ cd diskover-web
