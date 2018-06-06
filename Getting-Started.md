@@ -12,7 +12,7 @@ Most important is setting the ES_HOST to the hostname or ip of your ES server un
 
 **Change the default login username/password**
 
-Your login will expire after 60 min if no activity. You can also choose to disable logins.
+Your login will expire after 60 min if no activity. You can also choose to disable logins. (the default)
 
 ```
 <?php
