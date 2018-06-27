@@ -1,9 +1,11 @@
 If you want the buttons for directory reindexing to show up in diskover-web, edit Constants.php and set
 
+```
 // diskover.py socket listener server
 const ENABLE_SOCKET_CLIENT = TRUE;
 const SOCKET_LISTENER_HOST = '127.0.0.1';
 const SOCKET_LISTENER_PORT = 9999;
+```
 
 set ENABLE_SOCKET_CLIENT to TRUE
 
