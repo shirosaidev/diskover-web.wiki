@@ -15,3 +15,5 @@ after you enable you will see icon on admin and search results page that socket 
 
 run the socket server with `python diskover.py --listen --debug`
 listens on 9999 by default
+
+More info on [diskover socket server](https://github.com/shirosaidev/diskover/wiki/socket-server-(remote-commands)) wiki page.
