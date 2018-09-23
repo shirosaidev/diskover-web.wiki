@@ -25,7 +25,7 @@
 					<p>List total size (in bytes) of files with custom tag "version 1":<br />
 					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tagsize?tag_custom=version%201&type=file</code></p>
 					<p>List total number of files for each tag:<br />
-					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tagcount?&type=file</code></p>
+					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tagcount?type=file</code></p>
 					<p>List total number of files tagged delete:<br />
 					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/tagcount?tag=delete&type=file</code></p>
 					<p>List total number of files with custom tag "version 1":<br />
