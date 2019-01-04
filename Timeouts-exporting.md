@@ -1,1 +1,1 @@
-If you are using nginx and are getting timeout when exporting csv/json search results, increase parameters default_socket_timeout in the php.ini and fastcgi_read_timeout in nginx.conf.
+If you are using nginx and are getting timeout when exporting csv/json search results, increase parameters `default_socket_timeout` in php.ini and `fastcgi_read_timeout` in nginx.conf.
