@@ -47,31 +47,31 @@
 					<p>Curl example:<br />
 					<code>curl -X PUT http://localhost:8000/api.php/index/endpoint -d {}</code></p>
 					<p>Tag files delete:<br />
-					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagfile</code></p>
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagfile</code><br />
 					<code>{"tag": "delete", "files": ["/Users/shirosai/file1.png", "/Users/shirosai/file2.png"]}</code></p>
                     <p>Tag files delete and custom tag "version 1":<br />
-					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagfile</code></p>
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagfile</code><br />
 					<code>{"tag": "delete", "tag_custom": "version 1", "files": ["/Users/shirosai/file1.png", "/Users/shirosai/file2.png"]}</code></p>
 					<p>Tag directory archive (non-recursive):<br />
-					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code><br />
 					<code>{"tag": "archive", "path_parent": "/Users/shirosai/Downloads"}</code></p>
 					<p>Tag directory and all files in directory with custom tag "version 1" (non-recursive):<br />
-					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code><br />
 					<code>{"tag_custom": "version 1", "path_parent": "/Users/shirosai/Downloads", "tagfiles": "true"}</code></p>
                     <p>Tag directory and all sub dirs (no files) with custom tag "version 1" (recursive):<br />
-					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code><br />
 					<code>{"tag_custom": "version 1", "path_parent": "/Users/shirosai/Downloads", "recursive": "true"}</code></p>
                     <p>Tag directory and all items (files/directories) in directory and all sub dirs with custom tag "version 1" (recursive):<br />
-					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code><br />
 					<code>{"tag_custom": "version 1", "path_parent": "/Users/shirosai/Downloads", "recursive": "true", "files": "true"}</code></p>
                     <p>Remove tag from directory and all files in directory (non-recursive):<br />
-					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code><br />
 					<code>{"tag": "", "path_parent": "/Users/shirosai/Downloads", "tagfiles": "true"}</code></p>
                     <p>Remove tag_custom from directory and all files in directory (non-recursive):<br />
-					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code><br />
 					<code>{"tag_custom": "", "path_parent": "/Users/shirosai/Downloads", "tagfiles": "true"}</code></p>
                     <p>Remove tag and tag_custom from directory and all items (files/directories) in directory and all sub dirs (recursive):<br />
-					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
+					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code><br />
 					<code>{"tag": "", "tag_custom": "", "path_parent": "/Users/shirosai/Downloads", "recursive": "true"}</code></p>
 
 
