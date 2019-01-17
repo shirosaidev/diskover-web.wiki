@@ -72,3 +72,36 @@
                     <p>Remove tag and tag_custom from directory and all items (files/directories) in directory and all sub dirs (recursive):<br />
 					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code></p>
 					<code>{"tag": "", "tag_custom": "", "path_parent": "/Users/shirosai/Downloads", "recursive": "true"}</code></p>
+
+
+## Example usage in Python
+
+```
+"""example usage of diskover-web rest-api using requests and urllib
+"""
+import requests
+try:
+    from urllib import quote
+except ImportError:
+    from urllib.parse import quote
+
+
+url = "http://localhost:8000/api.php"
+
+# list all diskover indices
+r = requests.get('%s/list' % url)
+print(r.url + "\n")
+print(r.text + "\n")
+
+# list total number of files for each tag in diskover-index index
+index = "diskover-index"
+r = requests.get('%s/%s/tagcount?type=file' % (url, index))
+print(r.url + "\n")
+print(r.text + "\n")
+
+# list all png files in diskover-index index
+q = quote("extension:png AND _type:file AND filesize:>1048576")
+r = requests.get('%s/%s/search?query=%s' % (url, index, q))
+print(r.url + "\n")
+print(r.text + "\n")
+```
