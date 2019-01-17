@@ -105,4 +105,10 @@ q = quote("extension:png AND _type:file AND filesize:>1048576")
 r = requests.get('%s/%s/search?query=%s' % (url, index, q))
 print(r.url + "\n")
 print(r.text + "\n")
+
+# tag directory and all files in directory with tag "archive" (non-recursive)
+d = {'tag': 'archive', 'path_parent': '/Users/cp/Downloads', 'tagfiles': 'true'}
+r = requests.put('%s/%s/tagdir' % (url, index), data = json.dumps(d))
+print(r.url + "\n")
+print(r.text + "\n")
 ```
