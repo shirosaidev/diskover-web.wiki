@@ -1,6 +1,6 @@
 ## Usage
 
-### Get (with curl or web browser)
+<h3>Get (with curl or web browser)</h3>
 					<p>Getting file/directory tag info is done with the GET method.<br />
 					<p>Curl example:<br />
 					<code>curl -X GET http://localhost:8000/api.php/indexname/endpoint</code></p>
@@ -42,7 +42,7 @@
 <code>GET http://localhost:8000/api.php/diskover-2018.01.17/search?query=extension:png%20AND%20_type:file%20AND%20filesize:>1048576</code></p>
 					<br>
 
-### Update (with JSON object)
+<h3>Update (with JSON object)</h3>
 					<p>Updating file/directory tags is done with the PUT method. You can send a JSON object in the body. The call returns the number of items affected.<br />
 					<p>Curl example:<br />
 					<code>curl -X PUT http://localhost:8000/api.php/index/endpoint -d {}</code></p>
