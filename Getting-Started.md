@@ -1,3 +1,12 @@
+1) Install application dependencies
+
+```sh
+$ cd diskover-web
+$ composer install
+```
+
+2) Copy .sample files
+
 Copy diskover-web settings file (Constants.php) and other .sample files and adjust for your environment. **Set these files to have r/w permissions for the user running your web server.**
 
 ```sh
@@ -58,14 +67,14 @@ class Constants {
 }
 ```
 
-Create index.php symlink.
+3) Create index.php symlink.
 
 ```sh
 $ cd public
 $ ln -s dashboard.php index.php
 ```
 
-Start diskover web using PHP's built-in web server.
+4) Start diskover web using PHP's built-in web server (For best performance and production use, you should set up Nginx or Apache and php-fpm (fastcgi))
 
 ```sh
 $ cd public
@@ -87,7 +96,7 @@ APP_ES_INDEX2 for index2.
 
 If no indices are set as args, you will have the option to pick your indices when you open the dashboard page. You can change your indices after on the Admin page, in the url variables (index and index2) or by removing diskover cookies.
 
-Open your web browser and visit `http://<IP>:8000`. The default login is diskover / darkdata.
+5) Open your web browser and visit `http://<IP>:8000`. The default login is diskover / darkdata.
 
 * Supported browsers are Chrome and Safari
 * Cookies are required
