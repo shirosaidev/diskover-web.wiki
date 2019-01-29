@@ -1,4 +1,4 @@
-1) Install application dependencies
+1) Install application dependencies using php composer (you will need to install composer first if you don't already have it https://getcomposer.org/)
 
 ```sh
 $ cd diskover-web
