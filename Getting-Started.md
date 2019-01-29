@@ -23,6 +23,7 @@ Most important is setting the ES_HOST to the hostname or ip of your ES server un
 
 Your login will expire after 60 min if no activity. You can also choose to disable logins. (the default)
 
+### diskover-web settings file (Constants.php)
 ```
 <?php
 
