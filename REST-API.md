@@ -40,7 +40,6 @@
 					<code>GET http://localhost:8000/api.php/diskover-2018.01.17/dupessize</code></p>
 <p>Search index using ES query syntax:<br />
 <code>GET http://localhost:8000/api.php/diskover-2018.01.17/search?query=extension:png%20AND%20_type:file%20AND%20filesize:>1048576</code></p>
-					<br>
 
 <h3>Update (with JSON object)</h3>
 					<p>Updating file/directory tags is done with the PUT method. You can send a JSON object in the body. The call returns the number of items affected.<br />
@@ -78,7 +77,7 @@
 
 You may need to specify the header content type when using curl, for example:
 
-curl -H 'Content-Type: application/json' -X PUT ...
+```curl -H 'Content-Type: application/json' -X PUT ...```
 
 ## Example usage in Python
 
