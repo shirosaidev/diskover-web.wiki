@@ -74,6 +74,11 @@
 					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code><br />
 					<code>{"tag": "", "tag_custom": "", "path_parent": "/Users/shirosai/Downloads", "recursive": "true"}</code></p>
 
+## Curl
+
+You may need to specify the header content type when using curl, for example:
+
+curl -H 'Content-Type: application/json' -X PUT ...
 
 ## Example usage in Python
 
