@@ -79,6 +79,11 @@ You may need to specify the header content type when using curl, for example:
 
 ```curl -H 'Content-Type: application/json' -X PUT ...```
 
+## Nginx
+
+If you are using nginx, you may need to allow PUT request:
+https://www.digitalocean.com/community/questions/how-to-setup-nginx-to-accept-put-request
+
 ## Example usage in Python
 
 ```
