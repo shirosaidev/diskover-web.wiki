@@ -85,6 +85,10 @@ If you are using nginx, you may need to [allow PUT request](https://www.digitalo
 
 If you are getting timeouts and timeout errors in nginx logs, you may need to [increase time limits](https://www.digitalocean.com/community/questions/nginx-php5-fpm-error-110-connection-timed-out).
 
+## PHP timeouts
+
+If you are tagging a lot of files, you may get php timeouts, increase php [max execution time](https://www.php.net/manual/en/info.configuration.php#ini.max-execution-time).
+
 ## Example usage in Python
 
 ```
