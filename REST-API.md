@@ -88,7 +88,9 @@ If you are getting timeouts and timeout errors in nginx logs, you may need to [i
 If you are getting 404 on "list" or others, change nginx config for diskover-web server section
 
 location ~ \.php$ {
+
 to
+
 location ~ \.php(/|$) {
 
 
