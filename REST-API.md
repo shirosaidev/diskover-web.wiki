@@ -85,6 +85,13 @@ If you are using nginx, you may need to [allow PUT request](https://www.digitalo
 
 If you are getting timeouts and timeout errors in nginx logs, you may need to [increase time limits](https://www.digitalocean.com/community/questions/nginx-php5-fpm-error-110-connection-timed-out).
 
+If you are getting 404 on "list" or others, change nginx config for diskover-web server section
+
+location ~ \.php$ {
+to
+location ~ \.php(/|$) {
+
+
 ## PHP timeouts
 
 If you are tagging a lot of files, you may get php timeouts, increase php [max execution time](https://www.php.net/manual/en/info.configuration.php#ini.max-execution-time).
@@ -127,11 +134,3 @@ r = requests.put('%s/%s/tagdir' % (url, index), data = json.dumps(d))
 print(r.url + "\n")
 print(r.text + "\n")
 ```
-
-## Nginx setting for api
-
-If you are getting 404 on "list" or others, change nginx config for diskover-web server section
-
-location ~ \.php$ {
-to
-location ~ \.php(/|$) {
