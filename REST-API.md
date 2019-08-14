@@ -127,3 +127,11 @@ r = requests.put('%s/%s/tagdir' % (url, index), data = json.dumps(d))
 print(r.url + "\n")
 print(r.text + "\n")
 ```
+
+## Nginx setting for api
+
+If you are getting 404 on "list" or others, change nginx config for diskover-web server section
+
+location ~ \.php$ {
+to
+location ~ \.php(/|$) {
