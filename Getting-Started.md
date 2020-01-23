@@ -75,7 +75,7 @@ $ cd public
 $ ln -s dashboard.php index.php
 ```
 
-4) Start diskover web using PHP's built-in web server (For best performance and production use, you should set up Nginx or Apache and php-fpm (fastcgi))
+4) Start diskover web using PHP's built-in web server (**For best performance and production use, you should set up Nginx or Apache and php-fpm (fastcgi)**)
 
 ```sh
 $ cd public
