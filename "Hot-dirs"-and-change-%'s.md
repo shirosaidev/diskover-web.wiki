@@ -1,0 +1,1 @@
+When selecting 2 indices from the select index page, to see "Hot dirs" and change %'s in search results, see https://github.com/shirosaidev/diskover/wiki/Comparing-(diff)-files-between-two-indexes#hotdirs-and-change--diskover-web
