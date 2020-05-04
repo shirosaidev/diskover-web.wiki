@@ -1,4 +1,4 @@
-*diskover-web enterprise only
+***diskover-web enterprise only**
 
 To display thumbnails in search results and file view info pages you have to set up a symlink to the rootdir in the diskover-web public directory.
 
