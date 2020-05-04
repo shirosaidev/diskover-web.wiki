@@ -1,4 +1,4 @@
-***diskover-web enterprise only**
+**Thumbnail previews is an advanced feature only found in diskover enterprise https://diskoverspace.com**
 
 To display thumbnails in search results and file view info pages you have to set up a symlink to the ES index's rootdir in the diskover-web public directory.
 
