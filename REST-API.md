@@ -77,6 +77,8 @@
 
 diskover enterprise allows up to 3 custom tags, replace "tag_custom" with "tag_custom1", "tag_custom2", or "tag_custom3".
 
+Also diskover enterprise uses "type" instead of "_type" field.
+
 ## Curl
 
 You may need to specify the header content type when using curl, for example:
