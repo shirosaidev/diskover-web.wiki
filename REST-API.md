@@ -73,6 +73,10 @@
 					<code>PUT http://localhost:8000/api.php/diskover-2018.01.17/tagdir</code><br />
 					<code>{"tag": "", "tag_custom": "", "path_parent": "/Users/shirosai/Downloads", "recursive": "true", "tagfiles": "true"}</code></p>
 
+## diskover enterprise
+
+diskover enterprise allows up to 3 custom tags, replace "tag_custom" with "tag_custom1", "tag_custom2", or "tag_custom3".
+
 ## Curl
 
 You may need to specify the header content type when using curl, for example:
