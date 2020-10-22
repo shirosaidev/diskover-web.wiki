@@ -1,3 +1,5 @@
+More detailed instructions for installing and setting up diskover-web can be found on the [diskover wiki install guide](https://github.com/shirosaidev/diskover/wiki/Installation-Guide#installation-how-to---diskover-web).
+
 1) Install application dependencies using php composer (you will need to install composer first if you don't already have it, install with apt or yum or instructions here https://getcomposer.org/)
 
 ```sh
@@ -15,7 +17,7 @@ $ cp src/diskover/Constants.php.sample src/diskover/Constants.php
 $ cp public/smartsearches.txt.sample public/smartsearches.txt
 $ cp public/customtags.txt.sample public/customtags.txt
 $ cp public/extrafields.txt.sample public/extrafields.txt
-$ cp public/costanalysis.txt.sample public/costanalysis.txt  * Enterprise only
+$ cp public/costanalysis.txt.sample public/costanalysis.txt  (Enterprise only)
 ```
 
 Most important is setting the ES_HOST to the hostname or ip of your ES server unless it is running on the same host as diskover-web. The rest of the default settings should work fine unless you are using AWS Elasticsearch or are using a different port for Elasticsearch other than the default of 9200.
